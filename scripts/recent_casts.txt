@@ -1,0 +1,127 @@
+# Main casts of popular 2024 to 2026 films, from Wikipedia's lists of American films
+# (https://en.wikipedia.org/wiki/List_of_American_films_of_2024 and so on, read 31 December 2026).
+# Format: year | title | actors
+2024 | Deadpool & Wolverine | Ryan Reynolds, Hugh Jackman, Emma Corrin, Morena Baccarin, Rob Delaney, Leslie Uggams, Aaron Stanford, Matthew Macfadyen
+2024 | The Substance | Demi Moore, Margaret Qualley, Dennis Quaid
+2024 | Furiosa | Anya Taylor-Joy, Chris Hemsworth, Tom Burke, Alyla Browne
+2024 | Gladiator II | Paul Mescal, Pedro Pascal, Joseph Quinn, Fred Hechinger, Lior Raz, Derek Jacobi, Connie Nielsen, Denzel Washington
+2024 | Anora | Mikey Madison, Mark Eydelshteyn, Yura Borisov, Karren Karagulian, Vache Tovmasyan, Aleksei Serebryakov
+2024 | Alien: Romulus | Cailee Spaeny, David Jonsson, Archie Renaux, Isabela Merced, Spike Fearn, Aileen Wu
+2024 | Conclave | Ralph Fiennes, Stanley Tucci, John Lithgow, Lucian Msamati, Carlos Diehz, Sergio Castellitto, Isabella Rossellini
+2024 | Nosferatu | Bill Skarsgård, Nicholas Hoult, Lily-Rose Depp, Aaron Taylor-Johnson, Emma Corrin, Ralph Ineson, Simon McBurney, Willem Dafoe
+2024 | The Fall Guy | Ryan Gosling, Emily Blunt, Aaron Taylor-Johnson, Hannah Waddingham, Teresa Palmer, Stephanie Hsu, Winston Duke
+2024 | Civil War | Kirsten Dunst, Wagner Moura, Cailee Spaeny, Stephen McKinley Henderson, Sonoya Mizuno, Nick Offerman, Jesse Plemons
+2024 | Inside Out 2 | Amy Poehler, Maya Hawke, Kensington Tallman, Liza Lapira, Tony Hale, Lewis Black, Phyllis Smith, Ayo Edebiri, Lilimar, Grace Lu, Sumayyah Nuriddin-Green, Adèle Exarchopoulos, Diane Lane, Kyle MacLachlan, Paul Walter Hauser
+2024 | Wicked | Cynthia Erivo, Ariana Grande, Jonathan Bailey, Ethan Slater, Bowen Yang, Marissa Bode, Peter Dinklage, Michelle Yeoh, Jeff Goldblum
+2024 | Heretic | Hugh Grant, Sophie Thatcher, Chloe East
+2024 | The Wild Robot | Lupita Nyong'o, Pedro Pascal, Kit Connor, Bill Nighy, Stephanie Hsu, Mark Hamill, Catherine O'Hara, Matt Berry, Ving Rhames
+2024 | Longlegs | Maika Monroe, Nicolas Cage, Blair Underwood, Alicia Witt, Michelle Choi-Lee, Dakota Daulby, Kiernan Shipka
+2024 | Twisters | Daisy Edgar-Jones, Glen Powell, Anthony Ramos, Brandon Perea, Maura Tierney, Sasha Lane
+2024 | Carry-On | Taron Egerton, Sofia Carson, Danielle Deadwyler, Jason Bateman
+2024 | Road House | Jake Gyllenhaal, Daniela Melchior, Billy Magnussen, Jessica Williams, Darren Barnet, Arturo Castro, J.D. Pardo, Conor McGregor
+2024 | Joker: Folie à Deux | Joaquin Phoenix, Lady Gaga, Brendan Gleeson, Catherine Keener, Zazie Beetz, Steve Coogan, Harry Lawtey, Leigh Gill
+2024 | The Beekeeper | Jason Statham, Emmy Raver-Lampman, Josh Hutcherson, Bobby Naderi, Minnie Driver, Phylicia Rashad, Jeremy Irons
+2024 | Challengers | Zendaya, Josh O'Connor, Mike Faist
+2024 | A Quiet Place: Day One | Lupita Nyong'o, Joseph Quinn, Alex Wolff, Djimon Hounsou
+2024 | Beetlejuice Beetlejuice | Michael Keaton, Winona Ryder, Catherine O'Hara, Justin Theroux, Monica Bellucci, Jenna Ortega, Willem Dafoe
+2024 | The Ministry of Ungentlemanly Warfare | Henry Cavill, Eiza González, Alan Ritchson, Alex Pettyfer, Hero Fiennes Tiffin, Babs Olusanmokun, Henrique Zaga, Til Schweiger, Henry Golding, Cary Elwes
+2024 | Trap | Josh Hartnett, Ariel Donoghue, Saleka Shyamalan, Hayley Mills, Alison Pill
+2024 | Kingdom of the Planet of the Apes | Owen Teague, Freya Allan, Kevin Durand, Peter Macon, William H. Macy
+2024 | Venom: The Last Dance | Tom Hardy, Chiwetel Ejiofor, Juno Temple, Rhys Ifans, Peggy Lu, Alanna Ubach, Stephen Graham
+2024 | A Real Pain | Jesse Eisenberg, Kieran Culkin, Will Sharpe, Jennifer Grey, Kurt Egyiawan, Liza Sadovy, Daniel Oreskes
+2024 | The Brutalist | Adrien Brody, Felicity Jones, Guy Pearce, Joe Alwyn, Raffey Cassidy, Stacy Martin, Emma Laird, Isaach de Bankolé, Alessandro Nivola
+2024 | Red One | Dwayne Johnson, Chris Evans, Lucy Liu, J.K. Simmons, Kiernan Shipka, Bonnie Hunt, Kristofer Hivju, Nick Kroll
+2024 | Smile 2 | Naomi Scott, Rosemarie DeWitt, Lukas Gage, Miles Gutierrez-Riley, Peter Jacobson, Ray Nicholson, Dylan Gelula, Raúl Castillo, Kyle Gallner
+2024 | Speak No Evil | James McAvoy, Mackenzie Davis, Aisling Franciosi, Alix West Lefler, Dan Hough, Scoot McNairy
+2024 | Bad Boys: Ride or Die | Will Smith, Martin Lawrence, Vanessa Hudgens, Alexander Ludwig, Paola Núñez, Eric Dane, Ioan Gruffudd, Jacob Scipio, Melanie Liburd, Tasha Smith, Tiffany Haddish, Joe Pantoliano
+2024 | Argylle | Bryce Dallas Howard, Sam Rockwell, Bryan Cranston, Catherine O'Hara, Henry Cavill, Sofia Boutella, Dua Lipa, Ariana DeBose, John Cena, Samuel L. Jackson
+2024 | Kung Fu Panda 4 | Jack Black, Awkwafina, Bryan Cranston, James Hong, Ian McShane, Ke Huy Quan, Dustin Hoffman, Viola Davis
+2024 | Despicable Me 4 | Steve Carell, Kristen Wiig, Joey King, Miranda Cosgrove, Stephen Colbert, Sofia Vergara, Chloe Fineman, Steve Coogan, Will Ferrell
+2024 | Ghostbusters: Frozen Empire | Paul Rudd, Carrie Coon, Finn Wolfhard, Mckenna Grace, Kumail Nanjiani, Patton Oswalt, Celeste O'Connor, Logan Kim, Emily Alyn Lind, James Acaster, Bill Murray, Dan Aykroyd, Ernie Hudson, Annie Potts, William Atherton
+2024 | Megalopolis | Adam Driver, Giancarlo Esposito, Nathalie Emmanuel, Aubrey Plaza, Shia LaBeouf, Jon Voight, Laurence Fishburne, Talia Shire, Jason Schwartzman, Kathryn Hunter, Grace VanderWaal, Chloe Fineman, James Remar, D. B. Sweeney, Dustin Hoffman
+2024 | Juror #2 | Nicholas Hoult, Toni Collette, J. K. Simmons, Chris Messina, Zoey Deutch, Cedric Yarbrough, Kiefer Sutherland
+2024 | Saturday Night | Gabriel LaBelle, Rachel Sennott, Cory Michael Smith, Ella Hunt, Dylan O'Brien, Emily Fairn, Matt Wood, Lamorne Morris, Kim Matula, Finn Wolfhard, Nicholas Braun, Cooper Hoffman, Andrew Barth Feldman, Kaia Gerber, Tommy Dewey, Willem Dafoe, Matthew Rhys, J. K. Simmons
+2024 | MaXXXine | Mia Goth, Elizabeth Debicki, Moses Sumney, Michelle Monaghan, Bobby Cannavale, Halsey, Lily Collins, Giancarlo Esposito, Kevin Bacon
+2024 | Madame Web | Dakota Johnson, Sydney Sweeney, Celeste O'Connor, Isabela Merced, Tahar Rahim, Mike Epps, Emma Roberts, Adam Scott
+2024 | Damsel | Millie Bobby Brown, Ray Winstone, Nick Robinson, Shohreh Aghdashloo, Angela Bassett, Robin Wright
+2024 | Rebel Ridge | Aaron Pierre, Don Johnson, AnnaSophia Robb, David Denman, Emory Cohen, James Cromwell
+2024 | Wolfs | George Clooney, Brad Pitt, Amy Ryan, Austin Abrams, Poorna Jagannathan, Zlatko Burić, Richard Kind
+2024 | Blink Twice | Naomi Ackie, Channing Tatum, Christian Slater, Simon Rex, Adria Arjona, Kyle MacLachlan, Haley Joel Osment, Geena Davis, Alia Shawkat
+2024 | The Instigators | Matt Damon, Casey Affleck, Hong Chau, Michael Stuhlbarg, Paul Walter Hauser, Ving Rhames, Alfred Molina, Toby Jones, Jack Harlow, Ron Perlman
+2024 | Kraven the Hunter | Aaron Taylor-Johnson, Ariana DeBose, Fred Hechinger, Alessandro Nivola, Christopher Abbott, Russell Crowe
+2024 | Sonic the Hedgehog 3 | Jim Carrey, Ben Schwartz, Krysten Ritter, Natasha Rothwell, Shemar Moore, Lee Majdoub, Colleen O'Shaughnessey, James Marsden, Tika Sumpter, Idris Elba, Keanu Reeves
+2024 | Mufasa: The Lion King | Aaron Pierre, Kelvin Harrison Jr., John Kani, Seth Rogen, Billy Eichner, Tiffany Boone, Donald Glover, Mads Mikkelsen, Thandiwe Newton, Lennie James, Anika Noni Rose, Blue Ivy Carter
+2024 | A Complete Unknown | Timothée Chalamet, Edward Norton, Elle Fanning, Monica Barbaro, Boyd Holbrook, Dan Fogler, Norbert Leo Butz, Eriko Hatsune, Big Bill Morganfield, Will Harrison, Scoot McNairy
+2024 | Babygirl | Nicole Kidman, Harris Dickinson, Sophie Wilde, Antonio Banderas
+2024 | Queer | Daniel Craig, Drew Starkey, Jason Schwartzman, Henry Zaga, Omar Apollo, Lesley Manville
+2024 | Moana 2 | Auli'i Cravalho, Dwayne Johnson, Hualālai Chung, Rose Matafeo, David Fane, Awhimai Fraser, Khaleesi Lambert-Tsuda, Temuera Morrison, Nicole Scherzinger, Rachel House, Gerald Ramsey, Alan Tudyk
+2025 | Sinners | Michael B. Jordan, Hailee Steinfeld, Miles Caton, Jack O'Connell, Wunmi Mosaku, Jayme Lawson, Omar Benson Miller, Buddy Guy, Delroy Lindo
+2025 | One Battle After Another | Leonardo DiCaprio, Sean Penn, Benicio del Toro, Regina Hall, Teyana Taylor, Chase Infiniti
+2025 | Superman | David Corenswet, Rachel Brosnahan, Nicholas Hoult, Edi Gathegi, Anthony Carrigan, Nathan Fillion, Isabela Merced
+2025 | Weapons | Josh Brolin, Julia Garner, Alden Ehrenreich, Austin Abrams, Cary Christopher, Benedict Wong, Amy Madigan
+2025 | F1 | Brad Pitt, Damson Idris, Kerry Condon, Tobias Menzies, Kim Bodnia, Sarah Niles, Shea Whigham, Javier Bardem
+2025 | Snow White | Rachel Zegler, Andrew Burnap, Gal Gadot
+2025 | Frankenstein | Oscar Isaac, Jacob Elordi, Mia Goth, Felix Kammerer, David Bradley, Lars Mikkelsen, Christian Convery, Charles Dance, Christoph Waltz
+2025 | Thunderbolts* | Florence Pugh, Sebastian Stan, Wyatt Russell, Olga Kurylenko, Lewis Pullman, Geraldine Viswanathan, Chris Bauer, Wendell Pierce, David Harbour, Hannah John-Kamen, Julia Louis-Dreyfus
+2025 | The Fantastic Four: First Steps | Pedro Pascal, Vanessa Kirby, Ebon Moss-Bachrach, Joseph Quinn, Julia Garner, Sarah Niles, Mark Gatiss, Natasha Lyonne, Paul Walter Hauser, Ralph Ineson
+2025 | Mickey 17 | Robert Pattinson, Naomi Ackie, Steven Yeun, Patsy Ferran, Cameron Britton, Daniel Henshall, Stephen Park, Anamaria Vartolomei, Toni Collette, Mark Ruffalo
+2025 | Wake Up Dead Man | Daniel Craig, Josh O'Connor, Glenn Close, Josh Brolin, Mila Kunis, Jeremy Renner, Kerry Washington, Andrew Scott, Cailee Spaeny, Daryl McCormack, Thomas Haden Church, Jeffrey Wright
+2025 | Mission: Impossible - The Final Reckoning | Tom Cruise, Hayley Atwell, Ving Rhames, Simon Pegg, Esai Morales, Pom Klementieff, Henry Czerny, Holt McCallany, Janet McTeer, Nick Offerman, Hannah Waddingham, Tramell Tillman, Angela Bassett
+2025 | Bugonia | Emma Stone, Jesse Plemons, Aidan Delbis, Stavros Halkias, Alicia Silverstone
+2025 | 28 Years Later | Jodie Comer, Aaron Taylor-Johnson, Alfie Williams, Jack O'Connell, Edvin Ryding, Chi Lewis-Parry, Ralph Fiennes
+2025 | Marty Supreme | Timothée Chalamet, Gwyneth Paltrow, Odessa A'zion, Kevin O'Leary, Tyler Okonma, Abel Ferrara, Fran Drescher
+2025 | Avatar: Fire and Ash | Sam Worthington, Zoe Saldaña, Sigourney Weaver, Stephen Lang, Oona Chaplin, Cliff Curtis, Joel David Moore, CCH Pounder, Edie Falco, David Thewlis, Jemaine Clement, Giovanni Ribisi, Kate Winslet
+2025 | The Housemaid | Sydney Sweeney, Amanda Seyfried, Brandon Sklenar, Michele Morrone, Elizabeth Perkins
+2025 | Jurassic World Rebirth | Scarlett Johansson, Mahershala Ali, Jonathan Bailey, Rupert Friend, Manuel Garcia-Rulfo, Ed Skrein
+2025 | Captain America: Brave New World | Anthony Mackie, Danny Ramirez, Shira Haas, Carl Lumbly, Xosha Roquemore, Giancarlo Esposito, Liv Tyler, Tim Blake Nelson, Harrison Ford
+2025 | Companion | Sophie Thatcher, Jack Quaid, Lukas Gage, Megan Suri, Harvey Guillén, Rupert Friend
+2025 | The Gorge | Miles Teller, Anya Taylor-Joy, Sope Dirisu, Sigourney Weaver
+2025 | Final Destination Bloodlines | Kaitlyn Santa Juana, Teo Briones, Richard Harmon, Owen Patrick Joyner, Rya Kihlstedt, Anna Lore, Brec Bassinger, Tony Todd
+2025 | Predator: Badlands | Elle Fanning, Dimitrius Schuster-Koloamatangi
+2025 | A Minecraft Movie | Jason Momoa, Jack Black, Danielle Brooks, Emma Myers, Sebastian Eugene Hansen, Jennifer Coolidge
+2025 | Ballerina | Ana de Armas, Anjelica Huston, Gabriel Byrne, Lance Reddick, Catalina Sandino Moreno, Norman Reedus, Ian McShane, Keanu Reeves
+2025 | Zootopia 2 | Ginnifer Goodwin, Jason Bateman, Ke Huy Quan, Fortune Feimster, Andy Samberg, David Strathairn, Idris Elba, Shakira, Patrick Warburton, Quinta Brunson, Danny Trejo, Alan Tudyk, Nate Torrence, Bonnie Hunt, Don Lake, Jenny Slate
+2025 | The Long Walk | Cooper Hoffman, David Jonsson, Garrett Wareing, Joshua Odjick, Tut Nyuot, Charlie Plummer, Ben Wang, Roman Griffin Davis, Jordan Gonzalez, Josh Hamilton, Judy Greer, Mark Hamill
+2025 | Wicked: For Good | Cynthia Erivo, Ariana Grande, Jonathan Bailey, Ethan Slater, Bowen Yang, Marissa Bode
+2025 | How to Train Your Dragon | Mason Thames, Nico Parker, Gabriel Howell, Julian Dennison, Bronwyn James, Harry Trevaldwyn, Peter Serafinowicz, Nick Frost, Gerard Butler
+2025 | The Electric State | Millie Bobby Brown, Chris Pratt, Ke Huy Quan, Jason Alexander, Woody Norman, Giancarlo Esposito, Stanley Tucci, Woody Harrelson, Anthony Mackie, Brian Cox, Jenny Slate
+2025 | Black Bag | Cate Blanchett, Michael Fassbender, Marisa Abela, Tom Burke, Naomie Harris, Regé-Jean Page, Pierce Brosnan
+2025 | Warfare | D'Pharaoh Woon-A-Tai, Will Poulter, Cosmo Jarvis, Kit Connor, Finn Bennett, Taylor John Smith, Michael Gandolfini, Adain Bradley, Noah Centineo, Evan Holtzman, Henrique Zaga, Joseph Quinn, Charles Melton
+2025 | Nobody 2 | Bob Odenkirk, Connie Nielsen, John Ortiz, RZA, Colin Hanks, Colin Salmon, Christopher Lloyd, Sharon Stone
+2025 | The Naked Gun | Liam Neeson, Pamela Anderson, Paul Walter Hauser, CCH Pounder, Kevin Durand, Cody Rhodes, Eddy Yu, Liza Koshy, Danny Huston
+2025 | The Accountant 2 | Ben Affleck, Jon Bernthal, Cynthia Addai-Robinson, Daniella Pineda, Allison Robertson, J. K. Simmons
+2025 | Materialists | Dakota Johnson, Chris Evans, Zoë Winters, Marin Ireland, Louisa Jacobson, Pedro Pascal
+2025 | Eddington | Joaquin Phoenix, Pedro Pascal, Luke Grimes, Deirdre O'Connell, Micheal Ward, Amélie Hoeferle, Clifton Collins Jr., William Belleau, Austin Butler, Emma Stone
+2025 | The Phoenician Scheme | Benicio del Toro, Mia Threapleton, Michael Cera, Riz Ahmed, Tom Hanks, Bryan Cranston, Mathieu Amalric, Richard Ayoade, Jeffrey Wright, Scarlett Johansson, Benedict Cumberbatch, Rupert Friend, Hope Davis
+2025 | Tron: Ares | Jared Leto, Greta Lee, Evan Peters, Jodie Turner-Smith, Hasan Minhaj, Arturo Castro, Gillian Anderson, Jeff Bridges
+2025 | Black Phone 2 | Mason Thames, Madeleine McGraw, Jeremy Davies, Miguel Mora, Demián Bichir, Ethan Hawke
+2025 | Now You See Me: Now You Don't | Jesse Eisenberg, Woody Harrelson, Dave Franco, Isla Fisher, Justice Smith, Dominic Sessa, Ariana Greenblatt, Lizzy Caplan, Rosamund Pike, Morgan Freeman
+2025 | The Running Man | Glen Powell, William H. Macy, Lee Pace, Michael Cera, Emilia Jones, Daniel Ezra, Jayme Lawson, Sean Hayes, Colman Domingo, Josh Brolin
+2025 | Hamnet | Jessie Buckley, Paul Mescal, Emily Watson, Joe Alwyn, Noah Jupe
+2025 | Jay Kelly | George Clooney, Adam Sandler, Laura Dern, Billy Crudup, Riley Keough, Grace Edwards, Stacy Keach, Jim Broadbent, Patrick Wilson, Eve Hewson, Greta Gerwig, Alba Rohrwacher, Josh Hamilton, Lenny Henry, Emily Mortimer, Isla Fisher
+2025 | Train Dreams | Joel Edgerton, Felicity Jones, Nathaniel Arcand, Clifton Collins Jr., John Diehl, Paul Schneider, Kerry Condon, William H. Macy
+2025 | A House of Dynamite | Idris Elba, Rebecca Ferguson, Gabriel Basso, Jared Harris, Tracy Letts, Anthony Ramos, Moses Ingram, Jonah Hauer-King, Greta Lee, Jason Clarke
+2025 | Caught Stealing | Austin Butler, Regina King, Zoë Kravitz, Matt Smith, Liev Schreiber, Vincent D'Onofrio, Griffin Dunne, Carol Kane
+2025 | Happy Gilmore 2 | Adam Sandler, Julie Bowen, Christopher McDonald, Benny Safdie, John Daly, Ben Stiller
+2025 | Five Nights at Freddy's 2 | Josh Hutcherson, Elizabeth Lail, Piper Rubio, Mckenna Grace, Freddy Carter, Theodus Crane, Teo Briones, Wayne Knight, Skeet Ulrich, Matthew Lillard
+2026 | Project Hail Mary | Ryan Gosling, Sandra Hüller, James Ortiz, Lionel Boyce
+2026 | The Odyssey | Matt Damon, Tom Holland, Anne Hathaway, Robert Pattinson, Lupita Nyong'o, Samantha Morton, John Leguizamo, Zendaya, Charlize Theron
+2026 | Spider-Man: Brand New Day | Tom Holland, Zendaya, Sadie Sink, Jacob Batalon, Jon Bernthal, Florence Pugh, Tramell Tillman, Marisa Tomei, Mark Ruffalo
+2026 | Backrooms | Chiwetel Ejiofor, Renate Reinsve, Mark Duplass, Finn Bennett, Lukita Maxwell
+2026 | Michael | Jaafar Jackson, Nia Long, Juliano Krue Valdi, KeiLyn Durrel Jones, Laura Harrier, Jessica Sula, Mike Myers, Miles Teller, Colman Domingo
+2026 | Disclosure Day | Emily Blunt, Josh O'Connor, Colin Firth, Eve Hewson, Colman Domingo
+2026 | Resident Evil | Austin Abrams, Zach Cherry, Kali Reis, Paul Walter Hauser
+2026 | Send Help | Rachel McAdams, Dylan O'Brien, Edyll Ismail, Xavier Samuel, Chris Pang, Dennis Haysbert
+2026 | The Rip | Matt Damon, Ben Affleck, Steven Yeun, Teyana Taylor, Sasha Calle, Catalina Sandino Moreno, Scott Adkins, Kyle Chandler
+2026 | The Drama | Zendaya, Robert Pattinson, Alana Haim, Mamoudou Athie, Hailey Benton Gates
+2026 | 28 Years Later: The Bone Temple | Ralph Fiennes, Jack O'Connell, Alfie Williams, Erin Kellyman, Chi Lewis-Parry
+2026 | Masters of the Universe | Nicholas Galitzine, Camila Mendes, Alison Brie, James Purefoy, Morena Baccarin, Jóhannes Haukur Jóhannesson, Charlotte Riley, Kristen Wiig, Jared Leto, Idris Elba
+2026 | Obsession | Michael Johnston, Inde Navarrette, Cooper Tomlinson, Megan Lawless, Andy Richter
+2026 | Supergirl | Milly Alcock, Matthias Schoenaerts, Eve Ridley, David Krumholtz, Emily Beecham, David Corenswet, Jason Momoa
+2026 | Toy Story 5 | Tom Hanks, Tim Allen, Joan Cusack, Conan O'Brien, Scarlett Spears, Greta Lee, Shelby Rabara, Mykal-Michelle Harris, Craig Robinson
+2026 | Scream 7 | Neve Campbell, Isabel May, Jasmin Savoy Brown, Mason Gooding, Anna Camp, David Arquette, Michelle Randolph, Jimmy Tatro, Mckenna Grace, Asa Germann, Celeste O'Connor, Sam Rechner, Mark Consuelos, Tim Simons, Matthew Lillard, Joel McHale, Courteney Cox
+2026 | The Bride! | Jessie Buckley, Christian Bale, Peter Sarsgaard, Annette Bening, Jake Gyllenhaal, Penélope Cruz
+2026 | The Super Mario Galaxy Movie | Chris Pratt, Anya Taylor-Joy, Charlie Day, Jack Black, Keegan-Michael Key, Benny Safdie, Donald Glover, Glen Powell, Luis Guzman, Issa Rae, Kevin Michael Richardson, Brie Larson
+2026 | The Devil Wears Prada 2 | Meryl Streep, Anne Hathaway, Emily Blunt, Justin Theroux, Lucy Liu, Kenneth Branagh, Stanley Tucci
+2026 | Mortal Kombat II | Karl Urban, Adeline Rudolph, Jessica McNamee, Josh Lawson, Martyn Ford, Ludi Lin, Mehcad Brooks, Tati Gabrielle, Lewis Tan, Max Huang, Damon Herriman, Chin Han, Tadanobu Asano, Joe Taslim, Hiroyuki Sanada
+2026 | Wuthering Heights | Margot Robbie, Jacob Elordi, Hong Chau, Shazad Latif, Alison Oliver, Martin Clunes, Ewan Mitchell

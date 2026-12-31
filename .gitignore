@@ -1,0 +1,6 @@
+node_modules
+dist
+imdb_data
+sources
+__pycache__
+.vercel
